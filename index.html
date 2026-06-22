@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internet · Conciencia Histórica</title>
+  <meta name="description" content="Explora cómo Internet transforma nuestra comprensión del pasado. Una experiencia interactiva y elegante." />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============================================================
+  PRELOADER
+  ============================================================ -->
+  <div id="preloader" role="status" aria-label="Cargando">
+    <div class="preloader-bar"></div>
+    <p class="preloader-text">Conectando con la historia</p>
+  </div>
+
+  <!-- ============================================================
+  BARRA DE PROGRESO
+  ============================================================ -->
+  <div id="scroll-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- ============================================================
+  NAVBAR
+  ============================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-logo"><span>Historia</span></div>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero" class="active">Inicio</a></li>
+      <li><a href="#que-es-internet">Internet</a></li>
+      <li><a href="#conciencia-historica">Conciencia histórica</a></li>
+      <li><a href="#impacto-positivo">Impacto positivo</a></li>
+      <li><a href="#impacto-negativo">Impacto negativo</a></li>
+      <li><a href="#historia-internet">Historia</a></li>
+      <li><a href="#timeline">Línea del tiempo</a></li>
+      <li><a href="#museo-virtual">Museo</a></li>
+      <li><a href="#conclusion">Conclusión</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" aria-label="Alternar modo oscuro">☯</button>
+      <button id="focusToggle" aria-label="Modo enfoque"></button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+  BOTÓN FLOTANTE
+  ============================================================ -->
+  <button id="fab" aria-label="Volver arriba">↑</button>
+
+  <!-- ============================================================
+  MODO ENFOQUE
+  ============================================================ -->
+  <div class="focus-mode" id="focusMode">
+    <button class="focus-close" id="focusClose">✕</button>
+    <div id="focusContent">
+      <h2>Modo de enfoque</h2>
+      <p>Aquí se mostrará el contenido principal sin distracciones.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+  HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>Internet &amp; <span>Conciencia</span> Histórica</h1>
+      <div class="typing" id="typingText"></div>
+      <div class="hero-buttons">
+        <a href="#que-es-internet" class="btn">Explorar</a>
+        <a href="#timeline" class="btn btn-secondary">Línea del tiempo</a>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">⌄</div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: ¿QUÉ ES INTERNET?
+  ============================================================ -->
+  <section id="que-es-internet">
+    <div class="grid-2">
+      <div>
+        <h2 class="section-title">¿Qué es Internet?</h2>
+        <p class="section-sub">Una red global de redes que interconecta dispositivos y personas, transformando la forma en que accedemos, compartimos y creamos información.</p>
+        <p>Desde su origen como proyecto militar hasta convertirse en el ecosistema digital que habitamos, Internet ha redefinido la comunicación, el comercio y, sobre todo, nuestra relación con el conocimiento y la historia. En la actualidad, más de 5.300 millones de personas utilizan Internet, lo que representa el 65% de la población mundial.</p>
+        <p>Este entramado digital no solo facilita el acceso a la información, sino que también moldea nuestra percepción del tiempo, la memoria y la identidad colectiva. La conciencia histórica, entendida como la capacidad de comprender el pasado y proyectarlo hacia el futuro, se ve profundamente afectada por la inmediatez y la abundancia de datos que Internet ofrece.</p>
+        <div style="margin-top:1rem;"></div>
+        <span class="tooltip-text">El tráfico global de Internet supera los 4.5 zettabytes anuales.</span>
+          </span>
+        </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: CONCIENCIA HISTÓRICA (con sistema de like)
+  ============================================================ -->
+  <section id="conciencia-historica">
+    <h2 class="section-title">Conciencia histórica</h2>
+    <p class="section-sub">La capacidad de comprender el pasado, interpretar el presente y proyectar el futuro con pensamiento crítico.</p>
+    <div class="grid-4" id="concienciaCards">
+      <div class="card" data-id="1">
+        <span class="card-icon"></span>
+        <h3>Comprender el pasado</h3>
+        <p>Analizar fuentes primarias y secundarias, contextualizar eventos y reconocer la complejidad de las narrativas históricas.</p>
+      </div>
+      <div class="card" data-id="2">
+        <span class="card-icon"></span>
+        <h3>Interpretar el presente</h3>
+        <p>Leer la realidad actual a la luz de procesos históricos, identificando continuidades y rupturas que explican nuestro mundo.</p>
+      </div>
+      <div class="card" data-id="3">
+        <span class="card-icon"></span>
+        <h3>Pensamiento crítico</h3>
+        <p>Cuestionar dogmas, comparar versiones y construir juicios informados a partir de la evidencia disponible.</p>
+      </div>
+      <div class="card" data-id="4">
+        <span class="card-icon"></span>
+        <h3>Construir el futuro</h3>
+        <p>Usar la historia como brújula para las decisiones presentes, aprendiendo de los errores y aciertos del pasado.</p>
+      </div>
+    </div>
+    <div style="margin-top:2rem; background:var(--beige); padding:1.5rem; border-radius:var(--radius);">
+      <p style="font-style:italic; color:var(--dark-brown);">“La historia no es un manual, sino una brújula que nos orienta en la incertidumbre. Internet amplifica nuestra capacidad de navegar por ella, pero también nos exige mayor responsabilidad.”</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: HISTORIA DE INTERNET
+  ============================================================ -->
+  <section id="historia-internet">
+    <h2 class="section-title">Historia de Internet</h2>
+    <p class="section-sub">Un recorrido desde ARPANET hasta la inteligencia artificial, con hitos que han redefinido nuestra relación con la información.</p>
+    <div class="timeline" id="timelineContainer">
+      <div class="timeline-item" data-year="1969"><span class="year">1969</span><div class="desc">ARPANET: primer nodo entre UCLA y SRI.</div></div>
+      <div class="timeline-item" data-year="1983"><span class="year">1983</span><div class="desc">TCP/IP se convierte en el estándar, unificando redes.</div></div>
+      <div class="timeline-item" data-year="1989"><span class="year">1989</span><div class="desc">Tim Berners-Lee propone la World Wide Web.</div></div>
+      <div class="timeline-item" data-year="1993"><span class="year">1993</span><div class="desc">Primer navegador gráfico: Mosaic.</div></div>
+      <div class="timeline-item" data-year="1998"><span class="year">1998</span><div class="desc">Nace Google, revolucionando la búsqueda.</div></div>
+      <div class="timeline-item" data-year="2001"><span class="year">2001</span><div class="desc">Wikipedia: conocimiento colaborativo en abierto.</div></div>
+      <div class="timeline-item" data-year="2004"><span class="year">2004</span><div class="desc">Facebook expande las redes sociales a escala global.</div></div>
+      <div class="timeline-item" data-year="2007"><span class="year">2007</span><div class="desc">iPhone: Internet en el bolsillo, móvil y ubicuo.</div></div>
+      <div class="timeline-item" data-year="2010"><span class="year">2010</span><div class="desc">Computación en la nube y big data.</div></div>
+      <div class="timeline-item" data-year="2023"><span class="year">2023</span><div class="desc">IA generativa al alcance de todos (ChatGPT, etc.).</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: IMPACTO POSITIVO (con filtros y like)
+  ============================================================ -->
+  <section id="impacto-positivo">
+    <h2 class="section-title">Impacto positivo</h2>
+    <p class="section-sub">Internet democratiza el acceso a la historia y la cultura, abriendo puertas a un conocimiento antes reservado a unos pocos.</p>
+    <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1.5rem;">
+    </div>
+    <div class="grid-3" id="positivoGrid">
+      <div class="card" data-tag="cultura"><span class="card-icon"></span><h3>Bibliotecas digitales</h3><p>Miles de documentos históricos, manuscritos y libros antiguos disponibles en línea para cualquier persona con conexión.</p></div>
+      <div class="card" data-tag="cultura"><span class="card-icon"></span><h3>Museos virtuales</h3><p>Recorre el Louvre, el British Museum o el Prado sin salir de casa, con visitas guiadas y realidad aumentada.</p></div>
+      <div class="card" data-tag="educacion"><span class="card-icon"></span><h3>Educación digital</h3><p>Cursos masivos, tutoriales y recursos interactivos que permiten aprender historia en cualquier lugar y a cualquier ritmo.</p></div>
+      <div class="card" data-tag="cultura"><span class="card-icon"></span><h3>Diversidad de perspectivas</h3><p>Acceso a fuentes de todo el mundo, rompiendo el monopolio de las narrativas hegemónicas y enriqueciendo el debate.</p></div>
+      <div class="card" data-tag="educacion"><span class="card-icon"></span><h3>Documentales y archivos</h3><p>Contenido audiovisual de alta calidad que revive el pasado con rigor y emoción, disponible bajo demanda.</p></div>
+      <div class="card" data-tag="conservacion"><span class="card-icon"></span><h3>Conservación digital</h3><p>Archivos que protegen la memoria frente al deterioro físico, garantizando la perdurabilidad de documentos únicos.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: IMPACTO NEGATIVO (con like)
+  ============================================================ -->
+  <section id="impacto-negativo">
+    <h2 class="section-title">Impacto negativo</h2>
+    <p class="section-sub">Desafíos que Internet plantea a la conciencia histórica: desinformación, manipulación y fragmentación del conocimiento.</p>
+    <div class="grid-3">
+      <div class="card"><span class="card-icon"></span><h3>Noticias falsas</h3><p>La desinformación distorsiona la percepción histórica, creando relatos ficticios que se viralizan con facilidad.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Manipulación</h3><p>Uso político de la historia para fines partidistas, aprovechando la falta de contexto y la inmediatez.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Sesgos algorítmicos</h3><p>Los motores de búsqueda y redes sociales priorizan ciertas narrativas, creando burbujas informativas.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Sobrecarga informativa</h3><p>Difícil separar el ruido de la señal; la abundancia de datos puede llevar a la parálisis o a la superficialidad.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Dependencia tecnológica</h3><p>La memoria externalizada en dispositivos debilita el conocimiento profundo y la capacidad de retención.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Falta de contexto</h3><p>Fragmentos históricos sin marco crítico, que pueden ser malinterpretados o instrumentalizados.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: ANTES VS DESPUÉS
+  ============================================================ -->
+  <section id="antes-despues">
+    <h2 class="section-title">Antes vs Después</h2>
+    <p class="section-sub">Comparativa de cómo el acceso a la información histórica ha cambiado radicalmente con Internet.</p>
+    <div class="grid-2">
+      <div class="card" style="background:var(--beige);">
+        <h3>Antes de Internet</h3>
+        <ul style="list-style:none; padding:0;">
+          <li style="padding:0.4rem 0;">• Enciclopedias físicas (Britannica, Espasa)</li>
+          <li style="padding:0.4rem 0;">• Bibliotecas locales con horarios restringidos</li>
+          <li style="padding:0.4rem 0;">• Historia oral como fuente principal en muchas culturas</li>
+          <li style="padding:0.4rem 0;">• Acceso limitado a archivos y documentos originales</li>
+          <li style="padding:0.4rem 0;">• Investigación lenta y dependiente de intermediarios</li>
+        </ul>
+      </div>
+      <div class="card" style="background:var(--light-brown); color:var(--white);">
+        <h3 style="color:var(--white);">Después de Internet</h3>
+        <ul style="list-style:none; padding:0;">
+          <li style="padding:0.4rem 0;">• Archivos digitales globales accesibles 24/7</li>
+          <li style="padding:0.4rem 0;">• Colaboración internacional entre investigadores</li>
+          <li style="padding:0.4rem 0;">• Realidad virtual para recrear entornos históricos</li>
+          <li style="padding:0.4rem 0;">• Actualización constante y versiones múltiples</li>
+          <li style="padding:0.4rem 0;">• Democratización del conocimiento histórico</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: CASOS REALES (con like)
+  ============================================================ -->
+  <section id="casos-reales">
+    <h2 class="section-title">Casos reales</h2>
+    <div class="grid-3">
+      <div class="card"><span class="card-icon"></span><h3>Arqueología digital</h3><p>Reconstrucción 3D de Palmira, Siria, tras su destrucción por el Estado Islámico, utilizando imágenes de archivo y modelado.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Manuscritos de Qumrán</h3><p>Digitalización y acceso público a los Rollos del Mar Muerto, permitiendo a investigadores de todo el mundo estudiarlos sin desplazarse.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Memoria del Holocausto</h3><p>Plataformas como Yad Vashem y el USHMM digitalizan testimonios, documentos y fotografías, preservando la memoria de las víctimas.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Archivo de la Guerra Civil Española</h3><p>Digitalización de miles de documentos en el Archivo General de la Guerra Civil, accesibles en línea para investigadores y familiares.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Proyecto Catedrales</h3><p>Modelos 3D de catedrales góticas europeas, creados a partir de escaneos láser, permitiendo su estudio y conservación virtual.</p><</div>
+      <div class="card"><span class="card-icon"></span><h3>Base de datos de esclavitud</h3><p>Proyectos como "Slave Voyages" que recopilan rutas y datos de la trata transatlántica, accesibles para análisis histórico.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: FUTURO DE LA MEMORIA DIGITAL (nueva)
+  ============================================================ -->
+  <section id="futuro-memoria">
+    <h2 class="section-title">Futuro de la memoria digital</h2>
+    <p class="section-sub">Tendencias y desafíos que definirán la conservación histórica en las próximas décadas.</p>
+    <div class="grid-2">
+      <div>
+        <h3>Innovaciones tecnológicas</h3>
+        <ul>
+          <li>Archivos basados en blockchain para garantizar autenticidad.</li>
+          <li>Almacenamiento en ADN: capacidad de guardar petabytes en un gramo.</li>
+          <li>Realidad aumentada para superponer información histórica sobre el mundo físico.</li>
+          <li>Asistentes de IA que contextualizan automáticamente cualquier fuente.</li>
+        </ul>
+        <div class="credibility-meter" style="margin-top:1rem;">
+          <div class="credibility-meter-fill" style="width:67%;"></div>
+        </div>
+        <p style="font-size:0.8rem; margin-top:0.2rem;">Nivel de preparación tecnológica: 67%</p>
+      </div>
+      <div style="background:var(--beige); border-radius:var(--radius); padding:1.5rem;">
+        <h3>Desafíos éticos</h3>
+        <ul>
+          <li>¿Quién controla el archivo histórico del futuro?</li>
+          <li>El riesgo de la desinformación profunda (deepfakes históricos).</li>
+          <li>La brecha digital como nueva forma de analfabetismo histórico.</li>
+          <li>El derecho al olvido frente a la memoria perpetua.</li>
+        </ul>
+        <div class="credibility-meter" style="margin-top:1rem;">
+          <div class="credibility-meter-fill" style="width:42%; background:var(--light-brown);"></div>
+        </div>
+        <p style="font-size:0.8rem; margin-top:0.2rem;">Grado de consenso ético: 42%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: ALFABETIZACIÓN DIGITAL CRÍTICA (nueva)
+  ============================================================ -->
+  <section id="alfabetizacion">
+    <h2 class="section-title">Alfabetización digital crítica</h2>
+    <p class="section-sub">Habilidades necesarias para navegar el océano de información histórica con criterio.</p>
+    <div class="grid-4">
+      <div class="card"><span class="card-icon"></span><h3>Verificación de fuentes</h3><p>Saber identificar la autoría, fecha y contexto de cualquier documento digital.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Análisis de sesgos</h3><p>Reconocer los prejuicios implícitos en los algoritmos y en las narrativas dominantes.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Contraste de versiones</h3><p>Comparar múltiples relatos sobre un mismo evento para construir una visión compleja.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Pensamiento computacional</h3><p>Entender cómo funcionan los motores de búsqueda y las redes sociales para no ser manipulado.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: GLOSARIO INTERACTIVO (nuevo)
+  ============================================================ -->
+  <section id="glosario">
+    <h2 class="section-title">Glosario interactivo</h2>
+      <div><span class="glossary-term" onclick="toggleGlossary(this)">ARPANET</span><div class="glossary-definition">Red de computadoras creada por DARPA en 1969, precursora de Internet.</div></div>
+      <div><span class="glossary-term" onclick="toggleGlossary(this)">TCP/IP</span><div class="glossary-definition">Conjunto de protocolos que permiten la comunicación entre redes, adoptado en 1983.</div></div>
+      <div><span class="glossary-term" onclick="toggleGlossary(this)">World Wide Web</span><div class="glossary-definition">Sistema de hipertexto creado por Tim Berners-Lee en 1989 para compartir información.</div></div>
+      <div><span class="glossary-term" onclick="toggleGlossary(this)">Mosaic</span><div class="glossary-definition">Primer navegador gráfico popular, lanzado en 1993, que popularizó la web.</div></div>
+      <div><span class="glossary-term" onclick="toggleGlossary(this)">Algoritmo</span><div class="glossary-definition">Conjunto de reglas que sigue un software para procesar datos y tomar decisiones.</div></div>
+      <div><span class="glossary-term" onclick="toggleGlossary(this)">Big Data</span><div class="glossary-definition">Conjuntos de datos masivos que requieren herramientas especializadas para su análisis.</div></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+  SECCIÓN: ENTREVISTA VIRTUAL (nuevo)
+  ============================================================ -->
+  <section id="entrevista">
+    <h2 class="section-title">Entrevista virtual</h2>
+    <p class="section-sub">Preguntas y respuestas sobre el futuro de la memoria digital.</p>
+      <div>
+        <div class="interview-question" onclick="toggleAnswer(this)">▶ ¿Qué desafíos éticos plantea la inteligencia artificial en la historiografía?</div>
+        <div class="interview-answer">La IA puede generar narrativas sesgadas si no se entrena con fuentes diversas. Además, la falta de transparencia en los algoritmos dificulta la verificación.</div>
+      </div>
+      <div>
+        <div class="interview-question" onclick="toggleAnswer(this)">▶ ¿Cómo afecta la inmediatez digital a nuestra percepción del pasado?</div>
+        <div class="interview-answer">La inmediatez tiende a acortar la perspectiva histórica, haciendo que los eventos recientes parezcan más relevantes y los antiguos se diluyan.</div>
+      </div>
+      <div>
+        <div class="interview-question" onclick="toggleAnswer(this)">▶ ¿Qué papel juegan los archivos digitales en la construcción de identidades?</div>
+        <div class="interview-answer">Los archivos digitales permiten preservar identidades culturales, pero también pueden ser utilizados para imponer narrativas dominantes si no se gestionan con equidad.</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+  SECCIÓN: MAPA DE INFLUENCIAS (nuevo)
+  ============================================================ -->
+  <section id="mapa-influencias">
+    <h2 class="section-title">Mapa de influencias</h2>
+    <p class="section-sub">Haz clic en cada nodo para ver cómo Internet afecta a la conciencia histórica.</p>
+    <div class="mindmap">
+      <div class="mindmap-node" onclick="toggleNode(this)">Acceso a la información<span class="sub">Democratiza el conocimiento, pero puede generar sobrecarga.</span></div>
+      <div class="mindmap-node" onclick="toggleNode(this)">Narrativas digitales<span class="sub">Las redes sociales crean versiones alternativas de la historia.</span></div>
+      <div class="mindmap-node" onclick="toggleNode(this)">Preservación digital<span class="sub">Permite conservar, pero también modificar registros históricos.</span></div>
+      <div class="mindmap-node" onclick="toggleNode(this)">Educación histórica<span class="sub">Nuevas herramientas, pero también nuevos desafíos pedagógicos.</span></div>
+      <div class="mindmap-node" onclick="toggleNode(this)">Identidad y memoria<span class="sub">Internet fragmenta y globaliza las identidades históricas.</span></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: EDUCACIÓN Y APRENDIZAJE
+  ============================================================ -->
+  <section id="educacion">
+    <h2 class="section-title">Educación y aprendizaje</h2>
+    <p class="section-sub">Cómo Internet está transformando la enseñanza de la historia en las aulas y más allá.</p>
+    <div class="grid-3">
+      <div class="card"><span class="card-icon"></span><h3>Recursos interactivos</h3><p>Líneas de tiempo dinámicas, mapas históricos con capas y simulaciones que permiten a los estudiantes experimentar el pasado.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Foros y debates</h3><p>Espacios digitales donde los estudiantes discuten interpretaciones históricas, desarrollando su pensamiento crítico.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Acceso a fuentes primarias</h3><p>Los estudiantes pueden consultar cartas, diarios y documentos originales, fomentando la investigación directa.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Gamificación</h3><p>Juegos educativos que recrean eventos históricos, haciendo el aprendizaje más atractivo y memorable.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Colaboración global</h3><p>Proyectos conjuntos entre escuelas de diferentes países para investigar temas históricos desde múltiples perspectivas.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Recursos abiertos</h3><p>Bibliotecas digitales y repositorios de acceso abierto que eliminan barreras económicas para el aprendizaje.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: ÉTICA Y RESPONSABILIDAD
+  ============================================================ -->
+  <section id="etica">
+    <h2 class="section-title">Ética y responsabilidad</h2>
+    <p class="section-sub">El uso de Internet conlleva una responsabilidad ética en la construcción de la memoria colectiva.</p>
+    <div class="grid-2">
+      <div>
+        <h3>Desafíos éticos</h3>
+        <ul>
+          <li>¿Quién decide qué se conserva y qué se olvida?</li>
+          <li>La manipulación de imágenes y documentos históricos.</li>
+          <li>La brecha digital y la exclusión de voces minoritarias.</li>
+          <li>El derecho al olvido frente al derecho a la memoria.</li>
+        </ul>
+        <p style="margin-top:1rem;">Internet nos obliga a repensar los códigos éticos de la historiografía, incorporando la transparencia, la verificación y la pluralidad como pilares fundamentales.</p>
+      </div>
+      <div style="background:var(--beige); border-radius:var(--radius); padding:1.5rem;">
+        <h3>Principios para una historia digital responsable</h3>
+        <ul>
+          <li>Verificar siempre las fuentes</li>
+          <li>Contextualizar la información</li>
+          <li>Reconocer los sesgos propios y ajenos</li>
+          <li>Promover la diversidad de narrativas</li>
+          <li>Proteger la privacidad y los datos personales</li>
+        </ul>
+        <div style="margin-top:1rem; background:var(--white); padding:1rem; border-radius:var(--radius);">
+          <p><strong>Medidor de responsabilidad digital</strong></p>
+          <div class="credibility-meter"><div class="credibility-meter-fill" style="width:78%;"></div></div>
+          <p style="font-size:0.8rem;">Nivel de cumplimiento: 78%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: EJEMPLOS PRÁCTICOS
+  ============================================================ -->
+  <section id="ejemplos-practicos">
+    <h2 class="section-title">Ejemplos prácticos</h2>
+    <p class="section-sub">Recursos y herramientas que están cambiando la forma de acceder y comprender la historia.</p>
+    <div class="grid-4">
+      <div class="card"><span class="card-icon"></span><h3>Videos educativos</h3><p>Canales como Historia en 10 minutos, Crash Course o Khan Academy ofrecen contenido accesible y bien documentado.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Museos virtuales</h3><p>Google Arts &amp; Culture, el Museo del Prado o el Smithsonian ofrecen visitas virtuales con obras en alta resolución.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Bibliotecas digitales</h3><p>Europeana, la Biblioteca Digital Mundial y la Biblioteca Nacional de España ponen a disposición millones de documentos.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Archivos históricos</h3><p>Archivo Nacional de EE.UU., UK National Archives, Archivo de la Corona de Aragón, con buscadores avanzados.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Plataformas académicas</h3><p>JSTOR, Academia.edu, Google Scholar, que facilitan el acceso a artículos científicos y monografías.</p></div>
+      <div class="card"><span class="card-icon"></span><h3>Bases de datos especializadas</h3><p>Proyectos como Perseus Digital Library, Internet Archive, o el proyecto Gutenberg.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: CURIOSIDADES (acordeón)
+  ============================================================ -->
+  <section id="curiosidades">
+    <h2 class="section-title">Curiosidades</h2>
+    <p class="section-sub">Datos sorprendentes sobre la historia de Internet y su relación con la memoria.</p>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAccordion(this)">▸ ¿Sabías que el primer nombre de Internet fue ARPANET?</div>
+        <div class="accordion-body">La primera conexión se realizó entre la UCLA y el SRI en 1969. En ese momento, solo eran cuatro nodos interconectados.</div>
+      </div>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAccordion(this)">▸ ¿Sabías que la World Wide Web se creó en el CERN?</div>
+        <div class="accordion-body">Tim Berners-Lee la propuso en 1989 para facilitar el intercambio de información entre científicos. El primer sitio web sigue activo en info.cern.ch.</div>
+      </div>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAccordion(this)">▸ ¿Sabías que el primer navegador gráfico fue Mosaic?</div>
+        <div class="accordion-body">Apareció en 1993 y popularizó la Web. Más tarde, sus creadores fundaron Netscape, que dominó el mercado hasta la llegada de Internet Explorer.</div>
+      </div>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAccordion(this)">▸ ¿Sabías que Wikipedia es el mayor proyecto enciclopédico de la historia?</div>
+        <div class="accordion-body">Lanzada en 2001, cuenta con más de 55 millones de artículos en más de 300 idiomas, creados colaborativamente.</div>
+      </div>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAccordion(this)">▸ ¿Sabías que la memoria digital está en riesgo?</div>
+        <div class="accordion-body">El 80% de los datos digitales actuales podrían perderse en las próximas décadas debido a la obsolescencia de formatos y soportes.</div>
+      </div>
+      <div class="accordion">
+        <div class="accordion-header" onclick="toggleAccordion(this)">▸ ¿Sabías que el primer mensaje enviado por ARPANET fue "LO"?</div>
+        <div class="accordion-body">Intentaron escribir "LOGIN", pero el sistema colapsó después de la segunda letra. Así que el primer mensaje fue "LO".</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: ESTADÍSTICAS (contadores y gráficos)
+  ============================================================ -->
+  <section id="estadisticas">
+    <h2 class="section-title">Estadísticas</h2>
+    <p class="section-sub">Datos clave que muestran la magnitud de Internet en el ámbito histórico.</p>
+    <div class="grid-4 text-center">
+      <div><span class="stat-number" data-count="5.3"></span><p>Mil millones de usuarios de Internet (2024)</p></div>
+      <div><span class="stat-number" data-count="1.2"></span><p>Mil millones de sitios web activos</p></div>
+      <div><span class="stat-number" data-count="4.9"></span><p>Mil millones de búsquedas diarias en Google</p></div>
+      <div><span class="stat-number" data-count="2.5"></span><p>Mil millones de usuarios de redes sociales</p></div>
+    </div>
+    <div style="margin-top:3rem;">
+      <h3>Uso de fuentes históricas en línea (encuesta ficticia)</h3>
+      <div class="chart-bar"><span class="label">Enciclopedias</span><div class="bar" style="width:45%;"></div><span class="value">45%</span></div>
+      <div class="chart-bar"><span class="label">Archivos digitales</span><div class="bar" style="width:78%;"></div><span class="value">78%</span></div>
+      <div class="chart-bar"><span class="label">Redes sociales</span><div class="bar" style="width:62%;"></div><span class="value">62%</span></div>
+      <div class="chart-bar"><span class="label">Museos virtuales</span><div class="bar" style="width:33%;"></div><span class="value">33%</span></div>
+      <div class="chart-bar"><span class="label">Bibliotecas digitales</span><div class="bar" style="width:91%;"></div><span class="value">91%</span></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: LÍNEA DEL TIEMPO INTERACTIVA (con popup)
+  ============================================================ -->
+  <section id="timeline">
+    <h2 class="section-title">Línea del tiempo interactiva</h2>
+    <p class="section-sub">Haz clic en cada evento para descubrir más detalles sobre los hitos que han marcado la historia de Internet.</p>
+    <div class="timeline" id="timelineInteractive">
+      <div class="timeline-item" data-year="1969" data-desc="ARPANET: el primer nodo entre UCLA y SRI. Nació como proyecto militar pero rápidamente se expandió al ámbito académico."><span class="year">1969</span><div class="desc">ARPANET</div></div>
+      <div class="timeline-item" data-year="1983" data-desc="TCP/IP se convierte en el estándar, permitiendo la interconexión de redes heterogéneas. Es el nacimiento de Internet como lo conocemos."><span class="year">1983</span><div class="desc">TCP/IP</div></div>
+      <div class="timeline-item" data-year="1989" data-desc="Tim Berners-Lee propone la World Wide Web en el CERN. Un sistema de hipertexto que revolucionaría la forma de compartir información."><span class="year">1989</span><div class="desc">WWW</div></div>
+      <div class="timeline-item" data-year="1993" data-desc="Mosaic, el primer navegador gráfico, populariza la Web. Su interfaz intuitiva atrae a millones de usuarios."><span class="year">1993</span><div class="desc">Mosaic</div></div>
+      <div class="timeline-item" data-year="1998" data-desc="Google fundado por Larry Page y Sergey Brin. Su algoritmo de búsqueda cambia para siempre la forma de acceder a la información."><span class="year">1998</span><div class="desc">Google</div></div>
+      <div class="timeline-item" data-year="2001" data-desc="Wikipedia lanza su versión en inglés. El conocimiento colaborativo y gratuito se convierte en una realidad global."><span class="year">2001</span><div class="desc">Wikipedia</div></div>
+      <div class="timeline-item" data-year="2004" data-desc="Facebook se expande más allá de Harvard. Las redes sociales se convierten en el principal escaparate de la vida digital."><span class="year">2004</span><div class="desc">Facebook</div></div>
+      <div class="timeline-item" data-year="2007" data-desc="iPhone: Internet en el bolsillo. La movilidad y la ubicuidad redefinen el acceso a la información."><span class="year">2007</span><div class="desc">Smartphones</div></div>
+      <div class="timeline-item" data-year="2023" data-desc="IA generativa al alcance de todos. Modelos como ChatGPT democratizan la creación de contenido, pero también plantean desafíos éticos."><span class="year">2023</span><div class="desc">IA Generativa</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: MUSEO VIRTUAL (modal con más obras)
+  ============================================================ -->
+  <section id="museo-virtual">
+    <h2 class="section-title">Museo Virtual</h2>
+    <p class="section-sub">Obras históricas digitalizadas. Haz clic para ampliar y conocer su contexto.</p>
+    <div class="grid-3">
+      <div class="card" onclick="openModal('mona')" style="cursor:pointer;"><span class="card-icon"></span><h3>Mona Lisa</h3><p>Detalle de la obra maestra de Leonardo da Vinci, con análisis de su técnica y simbolismo.</p></div>
+      <div class="card" onclick="openModal('gutenberg')" style="cursor:pointer;"><span class="card-icon"></span><h3>Biblia de Gutenberg</h3><p>Primer libro impreso con tipos móviles (1455), digitalizado en alta resolución.</p></div>
+      <div class="card" onclick="openModal('rosetta')" style="cursor:pointer;"><span class="card-icon"></span><h3>Piedra Rosetta</h3><p>Clave para descifrar jeroglíficos egipcios, con explicación de su descubrimiento.</p></div>
+      <div class="card" onclick="openModal('codex')" style="cursor:pointer;"><span class="card-icon"></span><h3>Códice Mendoza</h3><p>Manuscrito azteca del siglo XVI, que narra la historia y tributos del imperio.</p></div>
+      <div class="card" onclick="openModal('magnacarta')" style="cursor:pointer;"><span class="card-icon"></span><h3>Magna Carta</h3><p>Documento fundamental del constitucionalismo inglés, con sus cláusulas originales.</p></div>
+      <div class="card" onclick="openModal('shakespeare')" style="cursor:pointer;"><span class="card-icon"></span><h3>Primer folio de Shakespeare</h3><p>Recopilación de las obras del bardo, publicada en 1623, digitalizada.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  MODAL
+  ============================================================ -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()" aria-label="Cerrar">✕</button>
+      <div id="modalBody">
+        <h3>Detalle de la obra</h3>
+        <p>Información ampliada sobre la pieza histórica.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+  SECCIÓN: BIBLIOTECA DIGITAL (flip cards)
+  ============================================================ -->
+  <section id="biblioteca-digital">
+    <h2 class="section-title">Biblioteca Digital</h2>
+    <p class="section-sub">Estantería interactiva: pasa el cursor sobre cada libro para leer su contenido.</p>
+    <div class="grid-3">
+      <div class="flip-card"><div class="flip-card-inner"><div class="flip-card-front"><span style="font-size:3rem;"></span><h3>Historia de la Web</h3><p>Un recorrido desde ARPANET hasta la Web 3.0.</p></div><div class="flip-card-back"><p>El libro analiza la evolución técnica y social de Internet, con especial atención a su impacto en la memoria colectiva.</p></div></div></div>
+      <div class="flip-card"><div class="flip-card-inner"><div class="flip-card-front"><span style="font-size:3rem;"></span><h3>Archivos Digitales</h3><p>Conservación y acceso en la era digital.</p></div><div class="flip-card-back"><p>Explora las estrategias de preservación digital, los formatos abiertos y los desafíos de la obsolescencia tecnológica.</p></div></div></div>
+      <div class="flip-card"><div class="flip-card-inner"><div class="flip-card-front"><span style="font-size:3rem;"></span><h3>Memoria y Redes</h3><p>Cómo las plataformas moldean el pasado.</p></div><div class="flip-card-back"><p>Un estudio sobre la influencia de las redes sociales en la construcción de narrativas históricas y la formación de identidades.</p></div></div></div>
+      <div class="flip-card"><div class="flip-card-inner"><div class="flip-card-front"><span style="font-size:3rem;"></span><h3>Historia Digital</h3><p>Métodos y herramientas para el historiador.</p></div><div class="flip-card-back"><p>Guía práctica sobre el uso de bases de datos, minería de textos y visualización de datos en la investigación histórica.</p></div></div></div>
+      <div class="flip-card"><div class="flip-card-inner"><div class="flip-card-front"><span style="font-size:3rem;"></span><h3>Ética de la Memoria</h3><p>Debates sobre el olvido y la preservación.</p></div><div class="flip-card-back"><p>Reflexiones filosóficas sobre qué debe ser recordado y qué puede ser olvidado en el universo digital.</p></div></div></div>
+      <div class="flip-card"><div class="flip-card-inner"><div class="flip-card-front"><span style="font-size:3rem;"></span><h3>Futuro del Pasado</h3><p>Inteligencia artificial e historia.</p></div><div class="flip-card-back"><p>Análisis de cómo la IA está cambiando la forma de escribir y enseñar historia, con sus oportunidades y riesgos.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: MITOS Y REALIDADES (tabs)
+  ============================================================ -->
+  <section id="mitos-realidades">
+    <h2 class="section-title">Mitos y realidades</h2>
+    <p class="section-sub">Desmontando creencias erróneas sobre Internet y la historia.</p>
+    <div class="tabs" id="mythTabs">
+      <button class="tab-btn active" data-tab="tab1">Mito 1</button>
+      <button class="tab-btn" data-tab="tab2">Mito 2</button>
+      <button class="tab-btn" data-tab="tab3">Mito 3</button>
+      <button class="tab-btn" data-tab="tab4">Mito 4</button>
+      <button class="tab-btn" data-tab="tab5">Mito 5</button>
+    </div>
+    <div class="tab-content active" id="tab1">
+      <h3>❌ Mito: "En Internet todo es verdad"</h3>
+      <p>✅ Realidad: La información debe ser verificada con fuentes confiables. La falta de filtros y la velocidad de difusión facilitan la propagación de bulos.</p>
+    </div>
+    <div class="tab-content" id="tab2">
+      <h3>❌ Mito: "La historia es objetiva en línea"</h3>
+      <p>✅ Realidad: Los algoritmos y los sesgos de los motores de búsqueda influyen en lo que vemos, creando burbujas informativas que pueden distorsionar la percepción.</p>
+    </div>
+    <div class="tab-content" id="tab3">
+      <h3>❌ Mito: "Internet ha hecho obsoleta a la historia"</h3>
+      <p>✅ Realidad: La historia sigue siendo una disciplina esencial para interpretar el presente. Internet es una herramienta, no un sustituto del análisis crítico.</p>
+    </div>
+    <div class="tab-content" id="tab4">
+      <h3>❌ Mito: "Todo lo que está en Internet es gratuito"</h3>
+      <p>✅ Realidad: Muchos archivos históricos y bases de datos requieren suscripción o tienen restricciones de uso. La gratuidad no es universal.</p>
+    </div>
+    <div class="tab-content" id="tab5">
+      <h3>❌ Mito: "La IA escribirá la historia por nosotros"</h3>
+      <p>✅ Realidad: La IA puede procesar datos, pero la interpretación histórica requiere juicio humano, contexto y sensibilidad cultural.</p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+  SECCIÓN: DRAG & DROP (ordenar eventos)
+  ============================================================ -->
+  <section id="drag-drop">
+    <h2 class="section-title">Ordena la historia</h2>
+    <p class="section-sub">Arrastra los siguientes eventos históricos y colócalos en el orden cronológico correcto (de más antiguo a más reciente).</p>
+    <div class="drag-container" id="dragContainer">
+      <div class="drag-item" draggable="true" data-order="1">ARPANET (1969)</div>
+      <div class="drag-item" draggable="true" data-order="3">WWW (1989)</div>
+      <div class="drag-item" draggable="true" data-order="2">TCP/IP (1983)</div>
+      <div class="drag-item" draggable="true" data-order="4">Google (1998)</div>
+      <div class="drag-item" draggable="true" data-order="5">Wikipedia (2001)</div>
+      <div class="drag-item" draggable="true" data-order="6">Facebook (2004)</div>
+      <div class="drag-item" draggable="true" data-order="7">Smartphones (2007)</div>
+      <div class="drag-item" draggable="true" data-order="8">IA Generativa (2023)</div>
+    </div>
+    <div class="drop-zone" id="dropZone">Suelta aquí los eventos en el orden correcto</div>
+    <button class="btn" onclick="checkDragOrder()" style="margin-top:1rem;">Comprobar orden</button>
+    <p id="dragFeedback" style="margin-top:1rem;"></p>
+  </section>
+
+  <!-- ============================================================
+  SECCIÓN: REFLEXIÓN FINAL
+  ============================================================ -->
+  <section id="conclusion">
+    <div style="background:var(--dark-brown); color:var(--cream); padding:3rem 2rem; border-radius:var(--radius); text-align:center;">
+      <h2 style="font-size:2.8rem; color:var(--cream);">Reflexión final</h2>
+      <p style="font-size:1.4rem; max-width:700px; margin:1.5rem auto; font-style:italic;">
+        “Internet no solo nos conecta con el presente, sino que redefine nuestra relación con el pasado. La conciencia histórica en la era digital exige pensamiento crítico, curiosidad y responsabilidad.”
+      </p>
+      <div style="margin-top:2rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+  SCRIPT EXTERNO
+  ============================================================ -->
+  <script src="script.js"></script>
+</body>
+</html>
